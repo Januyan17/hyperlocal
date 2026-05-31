@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "418005976039",
+    "project_id": "easybasket-d1fe9",
+    "storage_bucket": "easybasket-d1fe9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418005976039:android:91f838a8a242d592d67342",
+        "android_client_info": {
+          "package_name": "easybasket.com.au"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "418005976039-egu759ti8efdr0lputlsuo7nrsermq39.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFCAAuvE8KY849WoQAPTlOf1POAF2cWtU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "418005976039-egu759ti8efdr0lputlsuo7nrsermq39.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
