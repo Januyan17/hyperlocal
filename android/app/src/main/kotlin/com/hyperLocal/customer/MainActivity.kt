@@ -1,4 +1,4 @@
-package com.hyperLocal.customer
+package easybasket.com.au
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 

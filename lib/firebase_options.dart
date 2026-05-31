@@ -31,18 +31,12 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBaQDXl8DsuFqWS9l0IvJOM5UOlUyIPZ1s',
-    appId: '1:409860615050:android:3c7a6bd169479fb9bc7673',
-    messagingSenderId: '409860615050',
-    projectId: 'hyperlocal-f2232',
-    storageBucket: 'hyperlocal-f2232.firebasestorage.app',
+    apiKey: 'AIzaSyAFCAAuvE8KY849WoQAPTlOf1POAF2cWtU',
+    appId: '1:418005976039:android:91f838a8a242d592d67342',
+    messagingSenderId: '418005976039',
+    projectId: 'easybasket-d1fe9',
+    storageBucket: 'easybasket-d1fe9.firebasestorage.app',
   );
-
-//   apiKey: 'AIzaSyAFCAAuvE8KY849WoQAPTlOf1POAF2cWtU',
-// appId: '1:418005976039:android:91f838a8a242d592d67342',
-// messagingSenderId: '418005976039',
-// projectId: 'easybasket-d1fe9',
-// storageBucket: 'easybasket-d1fe9.firebasestorage.app',
 
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyDEntsIzadyUngBkl0lL8n1kxoQXs_FQlU',
@@ -50,7 +44,7 @@ class DefaultFirebaseOptions {
     messagingSenderId: '409860615050',
     projectId: 'hyperlocal-f2232',
     storageBucket: 'hyperlocal-f2232.firebasestorage.app',
-    iosBundleId: 'com.hyperLocal.customer',
+    iosBundleId: 'easybasket.com.au',
   );
 
   static const FirebaseOptions web = FirebaseOptions(
@@ -69,7 +63,7 @@ class DefaultFirebaseOptions {
     messagingSenderId: '409860615050',
     projectId: 'hyperlocal-f2232',
     storageBucket: 'hyperlocal-f2232.firebasestorage.app',
-    iosBundleId: 'com.example.hyperLocal',
+    iosBundleId: 'easybasket.com.au',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
